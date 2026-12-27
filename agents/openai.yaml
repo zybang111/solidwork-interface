@@ -1,0 +1,3 @@
+interface:
+  display_name: "solidwork接口"
+  short_description: "通过 SOLIDWORKS 官方接口生成可编辑零件与装配，校验配合、行程、干涉和引用"
